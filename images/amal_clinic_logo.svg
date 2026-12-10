@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Al Amal Clinic logo</title>
+  <desc id="desc">A white abstract human figure inside a teal circular emblem.</desc>
+  <defs>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#087F89"/>
+      <stop offset="1" stop-color="#12B9B3"/>
+    </linearGradient>
+  </defs>
+  <circle cx="512" cy="512" r="438" fill="url(#teal)"/>
+  <circle cx="512" cy="330" r="91" fill="#FFFFFF"/>
+  <path d="M160 355
+           C255 398 341 445 410 487
+           C449 511 480 522 512 522
+           C544 522 575 511 614 487
+           C683 445 769 398 864 355
+           C797 421 738 477 690 540
+           C645 599 617 674 600 760
+           L568 944
+           L456 944
+           L424 760
+           C407 674 379 599 334 540
+           C286 477 227 421 160 355 Z" fill="#FFFFFF"/>
+</svg>
