@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,18 +8,26 @@
   <!--style sheet-->
   <link rel="stylesheet" href="../Css/style.css">
 </head>
-<body>
-  <!-- <div class="demo-bar">Student demo project: not a real hospital. No data or money is collected.</div>
-  <nav class="navbar">
-    <a href="index.html" class="logo">Amal<span>Hospital</span></a>
-    <div class="nav-links"><a href="index.html">Home</a><a href="index.html#about">About</a><a href="clinic.html">School Clinic</a><a href="index.html#contact">Contact</a><a href="donate.html">Donate</a><a href="login.html">Login</a><a href="register.html" class="btn">Register</a></div>
-  </nav> -->
 
+<body>
+ 
   <main class="donate">
     <div class="panel-wide">
-      <h1>Create Account</h1>
-      <p class="sub">Join us and help our children</p>
+      <div class="login-head">
+        <img src="../images/amal_clinic_logo.svg">
+        <div>
+          <h1>Create Account</h1>
+          <p class="catch">Join our family and be part of their healing.</p>
+        </div>
+      </div>
       <form class="form-donate" id="reg">
+        <fieldset class="choices">
+          <legend>I am a</legend>
+          <label><input type="radio" name="role" value="parent" checked><span>Parent</span></label>
+          <label><input type="radio" name="role" value="volunteer"><span>Volunteer</span></label>
+          <label><input type="radio" name="role" value="donor"><span>Donor</span></label>
+        </fieldset><br>
+
         <label>Full name<input type="text" name="name" required></label>
         <label>E-mail<input type="email" name="email" required></label>
         <label>Phone<input type="tel" name="phone" required></label>
@@ -31,28 +40,29 @@
     </div>
   </main>
   <script>
-  const form = document.getElementById('reg');
-  const msg = document.getElementById('msg');
-  const pass = document.getElementById('pass');
-  const confirm = document.getElementById('confirm');
+    const form = document.getElementById('reg');
+    const msg = document.getElementById('msg');
+    const pass = document.getElementById('pass');
+    const confirm = document.getElementById('confirm');
 
-  form.addEventListener('submit', e => {
-    e.preventDefault();
+    form.addEventListener('submit', e => {
+      e.preventDefault();
 
-    if (pass.value !== confirm.value) {
-      msg.textContent = 'Passwords do not match.';
-      msg.style.color = '#c0392b';
-      return;
-    }
+      if (pass.value !== confirm.value) {
+        msg.textContent = 'Passwords do not match.';
+        msg.style.color = '#c0392b';
+        return;
+      }
 
-    msg.textContent = 'Password is correct. Redirecting...';
-    msg.style.color = '#117a65';
+      msg.textContent = 'Password is correct. Redirecting...';
+      msg.style.color = '#117a65';
 
-    setTimeout(() => {
-      window.location.href = 'index.html';
-    }, 1500);
-  });
-</script>
+      setTimeout(() => {
+        window.location.href = 'index.html';
+      }, 1500);
+    });
+  </script>
 
 </body>
+
 </html>

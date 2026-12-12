@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking | Amal Children's Hospital</title>
+  <!-- style sheet -->
+  <link rel="stylesheet" href="../Css/style.css">
+</head>
+
+<body>
+
+  <!-- start of navbar section -->
+  <nav class="navbar">
+    <a href="index.html" class="logo"><img src="../images/amal_clinic_logo.svg">Amal Hospital</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="clinic.html">School Clinic</a>
+      <a href="booking.html" class="active">Booking</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="donate.html">Donate</a>
+      <a href="login.html">Login</a>
+      <a href="register.html" class="btn" id="rg">Register</a>
+    </div>
+  </nav>
+  <!-- end of navbar section -->
+
+  <!-- start of main section -->
+  <main class="donate">
+    <div class="panel-wide">
+      <h1>Book A Visit</h1>
+      <hr>
+      <div class="booking-top">
+        <div class="child-card">
+          <img src="../images/gg.jpg">
+          <h3 id="card-name">Your Child</h3>
+        </div>
+        <p>Choose a department and a time that suits you, and we will take care of the rest.</p>
+      </div>
+
+      <form class="form-donate" id="booking">
+        <fieldset class="choices">
+          <legend>Choose a department</legend>
+          <label><input type="radio" name="department" value="Pediatrics" checked><span>Pediatrics</span></label>
+          <label><input type="radio" name="department" value="Dental"><span>Dental</span></label>
+          <label><input type="radio" name="department" value="Nutrition"><span>Nutrition</span></label>
+          <label><input type="radio" name="department" value="General"><span>General</span></label>
+        </fieldset><br>
+
+        <label>Doctor
+          <select name="doctor" id="doctor">
+            <option>Dr. Sara Adel - Pediatrician</option>
+            <option>Dr. Ali Omar - Dentist</option>
+            <option>Dr. Mona Samir - Nutritionist</option>
+            <option>Dr. Omar Nabil - General Practitioner</option>
+          </select>
+        </label>
+
+        <label>Child's name<input type="text" name="child" id="child" placeholder=" Enter your child's name" required></label>
+        <label>Child's age<input type="number" name="age" min="0" max="17" placeholder=" Age in years" required></label>
+        <label>Parent's name<input type="text" name="parent" placeholder=" Enter your name" required></label>
+        <label>Phone<input type="tel" name="phone" placeholder=" Enter your phone number" required></label>
+        <label>Date<input type="date" name="date" id="date" required></label>
+
+        <label>Time
+          <select name="time">
+            <option>09:00 AM</option>
+            <option>10:00 AM</option>
+            <option>11:00 AM</option>
+            <option>12:00 PM</option>
+            <option>02:00 PM</option>
+            <option>04:00 PM</option>
+          </select>
+        </label>
+
+        <button type="submit" class="btn">Book Now</button>
+        <p class="message" id="msg"></p>
+      </form>
+    </div>
+  </main>
+  <!-- end of main section -->
+
+  <!-- start footer home Section -->
+  <footer class="footer-home">
+    <div class="footer-content">
+      <h2>Amal Children's Hospital</h2>
+      <p>A better life for a better future.</p>
+    </div>
+
+    <table class="footer-table">
+      <tr>
+        <th>Pages</th>
+        <th>Acount</th>
+        <th>Contact</th>
+      </tr>
+      <tr>
+        <td><a href="index.html">Home</a></td>
+        <td><a href="login.html">Login</a></td>
+        <td><a href="#">2033500394</a></td>
+      </tr>
+      <tr>
+        <td><a href="clinic.html">School Clinic</a></td>
+        <td><a href="register.html">Register</a></td>
+        <td><a href="#">Or32@Yahoo.com</a></td>
+      </tr>
+      <tr>
+        <td><a href="donate.html">Donate</a></td>
+      </tr>
+      <tr>
+        <td><a href="booking.html">Booking</a></td>
+      </tr>
+    </table>
+  </footer>
+  <!-- end footer home Section -->
+
+  <script>
+    const form = document.getElementById('booking');
+    const msg = document.getElementById('msg');
+    const date = document.getElementById('date');
+    const doctor = document.getElementById('doctor');
+    const child = document.getElementById('child');
+    const cardName = document.getElementById('card-name');
+
+    // prevent choosing a day in the past
+    date.min = new Date().toISOString().split('T')[0];
+
+    // show the child's name under the photo while the user types
+    child.addEventListener('input', () => {
+      cardName.textContent = child.value || 'Your Child';
+    });
+
+    // pick the matching doctor when a department is chosen
+    const doctors = { Pediatrics: 0, Dental: 1, Nutrition: 2, General: 3 };
+    document.querySelectorAll('input[name="department"]').forEach(radio => {
+      radio.addEventListener('change', () => {
+        doctor.selectedIndex = doctors[radio.value];
+      });
+    });
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+
+      msg.textContent = 'Visit booked for ' + child.value + ' on ' + date.value + '. Redirecting...';
+      msg.style.color = '#117a65';
+
+      setTimeout(() => {
+        window.location.href = 'index.html';
+      }, 2000);
+    });
+  </script>
+
+</body>
+
+</html>

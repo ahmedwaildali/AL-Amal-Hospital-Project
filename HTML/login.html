@@ -13,9 +13,18 @@
 
   <main class="donate">
     <div class="panel-wide">
-      <h1>Welcome Back</h1>
-      <p>Log in to your account</p>
+      <!-- <h1>Welcome Back</h1>
+      <p>Log in to your account</p> -->
 
+      <div class="login-head">
+        <img src="../images/amal_clinic_logo.svg">
+        <div>
+          <h1>Welcome Back</h1>
+          <p>Because every child deserves a healthy tomorrow.</p>
+        </div>
+      </div>
+
+      <p>Log in to your account</p>
       <form class="form-donate" id="login">
         <label>E-mail<input type="email" name="email" required></label>
         <label>Password<input type="password" name="password" required></label>
@@ -34,7 +43,7 @@
       e.preventDefault();
 
       msg.textContent = 'Login successful. Redirecting...';
-      msg.style.color = ' #0b5345;';
+      msg.style.color = ' #0b5345';
 
       setTimeout(() => {
         window.location.href = 'index.html';
