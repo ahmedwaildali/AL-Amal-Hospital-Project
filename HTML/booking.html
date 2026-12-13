@@ -39,6 +39,7 @@
         <p>Choose a department and a time that suits you, and we will take care of the rest.</p>
       </div>
 
+      <!-- start of form-donate section -->
       <form class="form-donate" id="booking">
         <fieldset class="choices">
           <legend>Choose a department</legend>
@@ -57,7 +58,8 @@
           </select>
         </label>
 
-        <label>Child's name<input type="text" name="child" id="child" placeholder=" Enter your child's name" required></label>
+        <label>Child's name<input type="text" name="child" id="child" placeholder=" Enter your child's name"
+            required></label>
         <label>Child's age<input type="number" name="age" min="0" max="17" placeholder=" Age in years" required></label>
         <label>Parent's name<input type="text" name="parent" placeholder=" Enter your name" required></label>
         <label>Phone<input type="tel" name="phone" placeholder=" Enter your phone number" required></label>
@@ -77,6 +79,8 @@
         <button type="submit" class="btn">Book Now</button>
         <p class="message" id="msg"></p>
       </form>
+      <!-- end of form-donate section -->
+
     </div>
   </main>
   <!-- end of main section -->
@@ -114,6 +118,7 @@
   </footer>
   <!-- end footer home Section -->
 
+  <!-- script js -->
   <script>
     const form = document.getElementById('booking');
     const msg = document.getElementById('msg');
@@ -127,7 +132,7 @@
 
     // show the child's name under the photo while the user types
     child.addEventListener('input', () => {
-      cardName.textContent = child.value ;
+      cardName.textContent = child.value;
     });
 
     // pick the matching doctor when a department is chosen

@@ -129,7 +129,8 @@ a {
 .contact h2,
 .title,
 .intouch-home h2,
-.doctors h2,.about h2 {
+.doctors h2,
+.about h2 {
   width: 100%;
   text-align: center;
   margin-top: 20px;
@@ -142,7 +143,8 @@ a {
 .section-soft hr,
 .contact hr,
 .doctors hr,
-.donate hr,.about hr {
+.donate hr,
+.about hr {
   width: 180px;
   height: 4px;
   background-color: #e8705f;
@@ -197,6 +199,7 @@ a {
   gap: 20px;
   border-radius: 16px;
   margin-bottom: 60px;
+  box-shadow: 0 15px 20px rgba(11, 83, 69, 0.12);
 }
 .card img {
   width: 100%;
@@ -240,11 +243,11 @@ a {
   align-items: center;
   /* font-size: 32px; */
 }
-.icon img{
+.icon img {
   width: 120px;
   height: 120px;
   border-radius: 50%;
-  margin-bottom:20px ;
+  margin-bottom: 20px;
 }
 /* end doctor clinic Section */
 
@@ -494,7 +497,8 @@ input::placeholder {
 .login-head h1 {
   text-align: center;
 }
-.login-head p,.link a {
+.login-head p,
+.link a {
   text-align: left;
   margin: 0;
   color: #e8705f;
