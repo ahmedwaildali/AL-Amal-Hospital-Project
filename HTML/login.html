@@ -11,7 +11,7 @@
 
 <body>
 
-  <main class="donate">
+  <div class="donate">
     <div class="panel-wide">
 
       <div class="login-head">
@@ -21,8 +21,8 @@
           <p>Because every child deserves a healthy tomorrow.</p>
         </div>
       </div>
-
       <p>Log in to your account</p>
+
 
       <!-- start of form-donate section -->
       <form class="form-donate" id="login">
@@ -35,7 +35,7 @@
       <!-- end of form-donate section -->
 
     </div>
-  </main>
+  </div>
   
   <!-- script js -->
   <script>
@@ -45,7 +45,7 @@
     form.addEventListener('submit', e => {
       e.preventDefault();
 
-      msg.textContent = 'Login successful. Redirecting...';
+      msg.innerText = 'Login successful. Redirecting...';
       msg.style.color = ' #0b5345';
 
       setTimeout(() => {

@@ -360,8 +360,7 @@ input::placeholder {
 .form-donate select {
   height: 48px;
   width: 100%;
-  padding: 10px;
-  box-sizing: border-box;
+  padding-left: 10px;
   margin-top: 6px;
   border: 1px solid #6375773c;
   border-radius: 6px;
